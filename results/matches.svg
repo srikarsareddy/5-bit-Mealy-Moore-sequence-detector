@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360">
+<rect width="800" height="360" fill="white"/><g font-family="sans-serif" fill="#213344">
+<text x="20" y="35" font-size="22">Detections on the same 13 accepted bits</text>
+<path d="M115 270 H160V270 H205V270 H250V270 H295V270 H340V218 H385V218 H430V218 H475V166 H520V166 H565V166 H610V166 H655V166 H700V114" fill="none" stroke="#146e76" stroke-width="3"/>
+<text x="140" y="63" fill="#146e76">Overlap enabled: 3 matches</text>
+<path d="M115 270 H160V270 H205V270 H250V270 H295V270 H340V218 H385V218 H430V218 H475V218 H520V218 H565V218 H610V218 H655V218 H700V166" fill="none" stroke="#ab472b" stroke-width="3"/>
+<text x="140" y="88" fill="#ab472b">Overlap disabled: 2 matches</text>
+<text x="115" y="298" text-anchor="middle">0</text>
+<text x="160" y="298" text-anchor="middle">1</text>
+<text x="205" y="298" text-anchor="middle">2</text>
+<text x="250" y="298" text-anchor="middle">3</text>
+<text x="295" y="298" text-anchor="middle">4</text>
+<text x="340" y="298" text-anchor="middle">5</text>
+<text x="385" y="298" text-anchor="middle">6</text>
+<text x="430" y="298" text-anchor="middle">7</text>
+<text x="475" y="298" text-anchor="middle">8</text>
+<text x="520" y="298" text-anchor="middle">9</text>
+<text x="565" y="298" text-anchor="middle">10</text>
+<text x="610" y="298" text-anchor="middle">11</text>
+<text x="655" y="298" text-anchor="middle">12</text>
+<text x="700" y="298" text-anchor="middle">13</text>
+<text x="93" y="275">0</text>
+<text x="93" y="223">1</text>
+<text x="93" y="171">2</text>
+<text x="93" y="119">3</text>
+<text x="15" y="104">Matches</text><text x="315" y="335">Accepted input bits</text>
+</g></svg>
