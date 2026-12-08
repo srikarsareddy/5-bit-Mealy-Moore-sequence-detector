@@ -27,6 +27,7 @@ module seq_det_10110 (
     S_10110 = 3'd5   // Used only by Moore FSM
   } state_t;
 
+  logic overlap_at_match;
   state_t mealy_state, mealy_next;
   state_t moore_state, moore_next;
 
@@ -35,9 +36,11 @@ module seq_det_10110 (
   //============================================================================
   always_ff @(posedge clk or negedge rst_n) begin
     if (!rst_n) begin
+      overlap_at_match <= 0;
       mealy_state <= S_IDLE;
       moore_state <= S_IDLE;
     end else if (din_valid) begin
+      if (moore_state == S_1011 && !din) overlap_at_match <= ovlp_en;
       mealy_state <= mealy_next;
       moore_state <= moore_next;
     end
@@ -81,7 +84,7 @@ module seq_det_10110 (
       S_101:   moore_next = din ? S_1011 : S_10;
       S_1011:  moore_next = din ? S_1    : S_10110;  // "0" enters the 6th Moore state
       S_10110: begin
-        if (ovlp_en) begin
+        if (overlap_at_match) begin
           // Trailing "10" is already overlapped:
           // din=1 -> "101" (S_101); din=0 -> "100" (S_IDLE)
           moore_next = din ? S_101 : S_IDLE;
